@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De dónde vengo y dónde estoy</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f9;color:#243247;font:17px/1.65 Arial,sans-serif}
+header{background:#173c60;color:white;padding:45px 24px;text-align:center}
+header h1{font-size:clamp(28px,5vw,44px);line-height:1.2}
+main{max-width:950px;margin:auto;padding:20px}
+section{background:white;border-radius:18px;padding:25px;margin:24px 0;box-shadow:0 3px 15px #0000000a}
+h2{color:#205d91;line-height:1.3}
+h3{color:#245b79}
+.eyebrow{letter-spacing:2px;font-size:13px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.tile{background:#edf4fb;border-radius:12px;padding:18px}
+.tile strong{display:block;color:#173c60}
+.emoji{font-size:34px}
+.note{background:#e8f4ed;border-left:5px solid #388364;padding:18px;border-radius:8px;margin:16px 0}
+.example{background:#fff5df;padding:18px;border-radius:10px}
+button,.link{background:#205d91;color:white;border:0;border-radius:9px;padding:12px 20px;font-size:16px;cursor:pointer;text-decoration:none;display:inline-block;margin:8px 0}
+button:hover,.link:hover{background:#173c60}
+select,input[type=text],textarea{font:inherit;border:1px solid #b8c8d8;border-radius:8px;padding:10px;background:white;max-width:100%}
+textarea{width:100%;min-height:180px}
+.question{padding:14px 0;border-bottom:1px solid #e3eaf0}
+.feedback{display:block;font-weight:bold;margin:5px 0}
+.good{color:#207344}
+.bad{color:#a32d35}
+.progress{position:sticky;top:0;background:white;padding:12px 20px;z-index:10;box-shadow:0 2px 8px #0001}
+progress{width:100%;height:12px;accent-color:#287c60}
+label.check{display:block;padding:12px;background:#edf4fb;border-radius:10px;margin-top:18px;cursor:pointer}
+input[type=checkbox]{width:19px;height:19px;vertical-align:middle}
+table{width:100%;border-collapse:collapse}
+td,th{padding:10px;text-align:left;border-bottom:1px solid #dce5ee}
+th{background:#e6eff8}
+nav a{display:inline-block;margin:5px;padding:8px 12px;border-radius:8px;background:#e6eff8;color:#173c60;text-decoration:none}
+footer{text-align:center;padding:30px;color:#526477}
+</style>
+</head>
+<body>
+
+<header>
+<div class="eyebrow">ESPAÑOL EN CONTEXTO · B1–B2</div>
+<p>UNIDAD 1 · Mi vida, mis cambios y mi trayectoria</p>
+<h1>De dónde vengo<br>y dónde estoy</h1>
+<p>Itinerario 1 · Aprende a contar tu historia</p>
+</header>
+
+<div class="progress">
+<span id="progressText">Tu progreso: 0 de 8 bloques</span>
+<progress id="progress" value="0" max="8"></progress>
+</div>
+
+<main>
+
+<section>
+<h2>🎯 Tu objetivo</h2>
+<p>Al terminar este itinerario podrás hablar de las etapas de tu vida, explicar acontecimientos importantes y contar tu historia utilizando un vocabulario más preciso.</p>
+<a class="link" target="_blank" rel="noopener"
+href="https://docs.google.com/document/d/1uBcCymKT2QWRrV2irxwttEWiJF-HL2MP7yCgywiEcZk/edit">
+📖 Consultar mi guía de estudio
+</a>
+<nav>
+<a href="#etapas">Etapas</a>
+<a href="#acontecimientos">Acontecimientos</a>
+<a href="#familias">Familias de palabras</a>
+<a href="#colocaciones">Colocaciones</a>
+<a href="#pasado">El pasado</a>
+<a href="#historia">Narración</a>
+<a href="#escucha">Escucha</a>
+<a href="#reto">Reto final</a>
+</nav>
+</section>
+
+<section id="etapas">
+<h2>01 · Las etapas de la vida</h2>
+<p>Observa cómo podemos dividir nuestra trayectoria vital.</p>
+<div class="grid">
+<div class="tile"><span class="emoji">🧸</span><strong>Infancia</strong>Los primeros años de vida.</div>
+<div class="tile"><span class="emoji">🎒</span><strong>Adolescencia</strong>Una etapa de cambios físicos y personales.</div>
+<div class="tile"><span class="emoji">🎓</span><strong>Juventud</strong>Una época de descubrimientos y decisiones.</div>
+<div class="tile"><span class="emoji">💼</span><strong>Edad adulta</strong>Proyectos, responsabilidades y autonomía.</div>
+<div class="tile"><span class="emoji">🌳</span><strong>Madurez</strong>Experiencia y evolución personal.</div>
+<div class="tile"><span class="emoji">👴</span><strong>Vejez</strong>Una etapa avanzada de la vida.</div>
+</div>
+
+<h3>Practica</h3>
+<div id="quiz1"></div>
+<button onclick="checkQuiz('quiz1')">Comprobar respuestas</button>
+<div class="note">
+<strong>Habla en voz alta:</strong> ¿Cómo fue tu infancia? ¿Qué recuerdas de tu adolescencia? ¿Qué etapa estás viviendo actualmente?
+</div>
+<label class="check"><input type="checkbox" class="task" id="t1"> He terminado este bloque.</label>
+</section>
+
+<section id="acontecimientos">
+<h2>02 · Los acontecimientos vitales</h2>
+<p>Aprende verbos que te permiten explicar los momentos importantes de tu vida.</p>
+<div class="grid">
+<div class="tile"><strong>👶 Nacer</strong>Venir al mundo.</div>
+<div class="tile"><strong>🌱 Crecer</strong>Desarrollarse durante la vida.</div>
+<div class="tile"><strong>🎓 Graduarse</strong>Finalizar unos estudios y obtener un título.</div>
+<div class="tile"><strong>🔑 Independizarse</strong>Empezar a vivir de manera autónoma.</div>
+<div class="tile"><strong>📦 Mudarse</strong>Cambiar de vivienda.</div>
+<div class="tile"><strong>✈️ Emigrar</strong>Trasladarse a otro país o región para vivir.</div>
+<div class="tile"><strong>🏡 Establecerse</strong>Instalarse de forma relativamente estable.</div>
+<div class="tile"><strong>💍 Casarse</strong>Contraer matrimonio.</div>
+<div class="tile"><strong>🌅 Jubilarse</strong>Retirarse de la actividad laboral por jubilación.</div>
+</div>
+<h3>Elige el verbo adecuado</h3>
+<div id="quiz2"></div>
+<button onclick="checkQuiz('quiz2')">Comprobar respuestas</button>
+<div class="note">Consulta también las páginas 131–132 de <em>Más que palabras B1.1</em>, ejercicios 1 y 2.</div>
+<label class="check"><input type="checkbox" class="task" id="t2"> He terminado este bloque.</label>
+</section>
+
+<section id="familias">
+<h2>03 · Las familias de palabras</h2>
+<p>Aprender palabras relacionadas te ayuda a ampliar tu vocabulario y expresarte con mayor flexibilidad.</p>
+<div class="grid">
+<div class="tile"><strong>EMIGRAR</strong>emigración<br>emigrante</div>
+<div class="tile"><strong>INDEPENDIZARSE</strong>independencia<br>independiente</div>
+<div class="tile"><strong>ADAPTARSE</strong>adaptación<br>adaptable</div>
+<div class="tile"><strong>MADURAR</strong>madurez<br>maduro</div>
+<div class="tile"><strong>APRENDER</strong>aprendizaje<br>aprendiz</div>
+<div class="tile"><strong>CRECER</strong>crecimiento<br>creciente</div>
+</div>
+<h3>Completa las frases</h3>
+<div id="quiz3"></div>
+<button onclick="checkQuiz('quiz3')">Comprobar respuestas</button>
+<div class="note">Continúa con el ejercicio 3 de la página 132 de <em>Más que palabras B1.1</em>.</div>
+<label class="check"><input type="checkbox" class="task" id="t3"> He terminado este bloque.</label>
+</section>
+
+<section id="colocaciones">
+<h2>04 · Las palabras van juntas</h2>
+<p>En español no basta con conocer palabras aisladas. También necesitas conocer sus combinaciones habituales.</p>
+<table>
+<tr><th>Verbo</th><th>Combinación natural</th></tr>
+<tr><td>Tomar</td><td>una decisión</td></tr>
+<tr><td>Afrontar</td><td>una dificultad</td></tr>
+<tr><td>Superar</td><td>un obstáculo</td></tr>
+<tr><td>Alcanzar</td><td>un objetivo</td></tr>
+<tr><td>Aprovechar</td><td>una oportunidad</td></tr>
+<tr><td>Adquirir</td><td>experiencia</td></tr>
+<tr><td>Asumir</td><td>una responsabilidad</td></tr>
+<tr><td>Cometer</td><td>un error</td></tr>
+<tr><td>Cumplir</td><td>un sueño</td></tr>
+<tr><td>Ganar</td><td>confianza</td></tr>
+</table>
+<h3>Encuentra la combinación correcta</h3>
+<div id="quiz4"></div>
+<button onclick="checkQuiz('quiz4')">Comprobar respuestas</button>
+<div class="example">
+En mi vida he tenido que <strong>tomar decisiones</strong>, <strong>afrontar dificultades</strong> y <strong>superar obstáculos</strong>. Gracias a esas experiencias, he conseguido <strong>ganar confianza</strong>.
+</div>
+<label class="check"><input type="checkbox" class="task" id="t4"> He terminado este bloque.</label>
+</section>
+
+<section id="pasado">
+<h2>05 · Los cuatro tiempos del pasado</h2>
+<div class="grid">
+<div class="tile">
+<strong>Perfecto compuesto</strong>
+<p>Pasado relacionado con el presente.</p>
+<p>Este año <b>he aprendido</b> mucho.</p>
+</div>
+<div class="tile">
+<strong>Indefinido</strong>
+<p>Acontecimiento situado en un pasado terminado.</p>
+<p>En 2023 <b>me mudé</b> a España.</p>
+</div>
+<div class="tile">
+<strong>Imperfecto</strong>
+<p>Hábitos, descripciones y circunstancias del pasado.</p>
+<p>Antes <b>vivía</b> en Rumanía.</p>
+</div>
+<div class="tile">
+<strong>Pluscuamperfecto</strong>
+<p>Acción anterior a otro momento pasado.</p>
+<p>Antes de mudarme, nunca <b>había vivido</b> en otro país.</p>
+</div>
+</div>
+<h3>Observa la relación temporal</h3>
+<svg viewBox="0 0 640 160" width="100%" role="img" aria-label="Línea temporal desde una experiencia anterior hasta el presente">
+<line x1="40" y1="80" x2="600" y2="80" stroke="#71859b" stroke-width="4"/>
+<polygon points="600,80 585,72 585,88" fill="#71859b"/>
+<rect x="45" y="52" width="235" height="12" rx="6" fill="#6c92c0"/>
+<circle cx="310" cy="80" r="10" fill="#b77925"/>
+<circle cx="100" cy="80" r="8" fill="#8556a5"/>
+<circle cx="575" cy="80" r="10" fill="#32805d"/>
+<g font-family="Arial" font-size="15" text-anchor="middle" fill="#243247">
+<text x="155" y="38">Antes vivía en Rumanía</text>
+<text x="100" y="112">Había estudiado</text>
+<text x="100" y="130">español</text>
+<text x="310" y="112">Me mudé</text>
+<text x="545" y="112">He aprendido</text>
+<text x="575" y="145">AHORA</text>
+</g>
+</svg>
+<h3>Elige el tiempo verbal</h3>
+<div id="quiz5"></div>
+<button onclick="checkQuiz('quiz5')">Comprobar respuestas</button>
+<label class="check"><input type="checkbox" class="task" id="t5"> He terminado este bloque.</label>
+</section>
+
+<section id="historia">
+<h2>06 · Aprende a contar una historia</h2>
+<p>Organiza los acontecimientos para que tu interlocutor pueda seguir tu relato.</p>
+<div class="grid">
+<div class="tile"><strong>1. Contexto</strong>¿Dónde estabas? ¿Cómo era tu vida?</div>
+<div class="tile"><strong>2. Acontecimiento</strong>¿Qué ocurrió?</div>
+<div class="tile"><strong>3. Dificultad</strong>¿Qué problemas aparecieron?</div>
+<div class="tile"><strong>4. Reacción</strong>¿Qué hiciste?</div>
+<div class="tile"><strong>5. Resultado</strong>¿Qué pasó finalmente?</div>
+<div class="tile"><strong>6. Reflexión</strong>¿Qué aprendiste?</div>
+</div>
+<h3>Conectores que te ayudan</h3>
+<div class="example">
+Por aquel entonces · Un día · Al cabo de unos meses · Al año siguiente · A partir de entonces · Poco a poco · Finalmente · Desde entonces.
+</div>
+<h3>Ordena las ideas</h3>
+<p>Selecciona la posición de cada fragmento para reconstruir una historia coherente.</p>
+<div id="quiz6"></div>
+<button onclick="checkQuiz('quiz6')">Comprobar respuestas</button>
+<label class="check"><input type="checkbox" class="task" id="t6"> He terminado este bloque.</label>
+</section>
+
+<section id="escucha">
+<h2>07 · Escucha una historia de vida</h2>
+<p>Escucha la historia de Daniel. Intenta comprenderla sin leer la transcripción.</p>
+<button onclick="listen()">🔊 Escuchar</button>
+<button onclick="stopAudio()">⏹ Detener</button>
+<p id="audioStatus" aria-live="polite"></p>
+<div id="quiz7"></div>
+<button onclick="checkQuiz('quiz7')">Comprobar comprensión</button>
+<details>
+<summary>Consultar la transcripción</summary>
+<p id="transcript"></p>
+</details>
+<label class="check"><input type="checkbox" class="task" id="t7"> He terminado este bloque.</label>
+</section>
+
+<section id="reto">
+<h2>08 · Tu reto: mi línea de vida</h2>
+<p>Escribe seis acontecimientos importantes de tu vida. Incluye fechas o referencias temporales.</p>
+<div class="grid" id="timeline"></div>
+<h3>Ahora cuenta tu historia</h3>
+<p>Habla durante dos o tres minutos. Utiliza tu línea de vida como apoyo, pero intenta no leer.</p>
+<div class="note">
+Intenta utilizar cinco colocaciones, tres conectores temporales y los tiempos del pasado que necesites.
+</div>
+<h3>Escribe una breve autobiografía</h3>
+<textarea id="writing" placeholder="Nací en... Durante mi infancia... Por aquel entonces..."></textarea>
+<button onclick="saveWriting()">Guardar mi trabajo</button>
+<button onclick="downloadWork()">Descargar mi trabajo</button>
+<p id="saved" aria-live="polite"></p>
+<h3>Comprueba tus avances</h3>
+<p>¿Puedes contar tu historia sin traducir constantemente? ¿Has utilizado vocabulario nuevo? ¿Has organizado bien los acontecimientos?</p>
+<label class="check"><input type="checkbox" class="task" id="t8"> He realizado mi reto final.</label>
+</section>
+
+<section>
+<h2>🏁 Antes de terminar</h2>
+<p>Revisa los ejercicios en los que hayas cometido errores. Vuelve a practicar las expresiones que todavía no utilizas con naturalidad.</p>
+<p>Conserva tu autobiografía para comentarla con tu profesor.</p>
+<a class="link" href="#etapas">Volver a practicar</a>
+</section>
+
+</main>
+<footer>ESPAÑOL EN CONTEXTO · Del B1 al B2<br>Unidad 1 · Itinerario 1</footer>
+
+<script>
+const quizzes={
+quiz1:[
+["Los primeros años de vida corresponden a…",["la madurez","la infancia","la vejez"],1],
+["La etapa de transición entre la infancia y la edad adulta es…",["la adolescencia","la vejez","la madurez"],0],
+["Una persona jubilada de 85 años se encuentra normalmente en…",["la juventud","la adolescencia","la vejez"],2],
+["La etapa posterior a la adolescencia se denomina habitualmente…",["infancia","juventud","vejez"],1]
+],
+quiz2:[
+["Cambiar de vivienda.",["Mudarse","Graduarse","Jubilarse"],0],
+["Terminar unos estudios y obtener un título.",["Emigrar","Graduarse","Casarse"],1],
+["Trasladarse a otro país para vivir.",["Crecer","Nacer","Emigrar"],2],
+["Dejar de depender económicamente de los padres.",["Independizarse","Jubilarse","Graduarse"],0],
+["Instalarse de forma estable en una ciudad.",["Nacer","Establecerse","Crecer"],1]
+],
+quiz3:[
+["Mi ___ a España fue bastante rápida.",["adaptación","adaptable","adaptar"],0],
+["Desde joven quería ser ___.",["independencia","independiente","independizarse"],1],
+["La ___ me ha permitido conocer otras culturas.",["emigrante","emigrar","emigración"],2],
+["Aquella experiencia me ayudó a alcanzar una mayor ___.",["madurez","madurar","maduro"],0],
+["El ___ de una lengua requiere práctica.",["aprendiz","aprendizaje","aprender"],1]
+],
+quiz4:[
+["___ una decisión importante.",["Hacer","Tomar","Poner"],1],
+["___ un obstáculo.",["Superar","Fabricar","Meter"],0],
+["___ una oportunidad.",["Colocar","Poner","Aprovechar"],2],
+["___ un error.",["Cometer","Alcanzar","Cumplir"],0],
+["___ experiencia profesional.",["Poner","Adquirir","Meter"],1],
+["___ una responsabilidad.",["Fabricar","Asumir","Colocar"],1],
+["___ un objetivo.",["Alcanzar","Meter","Poner"],0]
+],
+quiz5:[
+["Cuando era pequeño, ___ en un pueblo.",["viví","vivía","he vivido"],1],
+["En 2023 ___ a España.",["llegué","llegaba","he llegado"],0],
+["Este año ___ mucho vocabulario.",["aprendía","había aprendido","he aprendido"],2],
+["Antes de llegar a España, nunca ___ fuera de mi país.",["he vivido","había vivido","viviré"],1],
+["Mientras estudiaba, también ___ en un restaurante todos los fines de semana.",["trabajaba","he trabajado","trabajaré"],0],
+["Ayer ___ una decisión importante.",["tomaba","tomaré","tomé"],2]
+],
+quiz6:[
+["Finalmente, encontré un trabajo estable.",["1","2","3","4","5"],4],
+["Por aquel entonces, vivía en Rumanía.",["1","2","3","4","5"],0],
+["Al llegar, me costaba comunicarme.",["1","2","3","4","5"],2],
+["Un día decidí mudarme a España.",["1","2","3","4","5"],1],
+["Poco a poco, fui ganando confianza.",["1","2","3","4","5"],3]
+],
+quiz7:[
+["¿Dónde nació Daniel?",["España","Rumanía","Italia"],1],
+["¿Qué hacía antes de mudarse?",["Trabajaba en un taller","Estudiaba medicina","Era profesor"],0],
+["¿Qué dificultad tuvo al principio?",["Encontrar una vivienda","Conducir","Comunicarse en español"],2],
+["¿Qué hizo para mejorar?",["Dejó de estudiar","Empezó un curso de español","Volvió a Rumanía"],1],
+["¿Qué ha conseguido?",["Ganar confianza","Jubilarse","Comprar un taller"],0]
+]
+};
+
+function renderQuiz(id){
+const root=document.getElementById(id);
+quizzes[id].forEach((q,i)=>{
+const div=document.createElement("div");
+div.className="question";
+const label=document.createElement("label");
+label.htmlFor=id+"_"+i;
+label.textContent=(i+1)+". "+q[0];
+div.appendChild(label);
+div.appendChild(document.createElement("br"));
+const select=document.createElement("select");
+select.id=id+"_"+i;
+select.add(new Option("Selecciona una respuesta",""));
+q[1].forEach((option,j)=>select.add(new Option(option,j)));
+div.appendChild(select);
+const feedback=document.createElement("span");
+feedback.className="feedback";
+feedback.id=id+"_f"+i;
+feedback.setAttribute("aria-live","polite");
+div.appendChild(feedback);
+root.appendChild(div);
+});
+const result=document.createElement("p");
+result.id=id+"_result";
+result.setAttribute("aria-live","polite");
+root.appendChild(result);
+}
+
+function checkQuiz(id){
+let score=0;
+quizzes[id].forEach((q,i)=>{
+const val=document.getElementById(id+"_"+i).value;
+const f=document.getElementById(id+"_f"+i);
+if(val===""){
+f.textContent="Selecciona una respuesta.";
+f.className="feedback bad";
+}else if(Number(val)===q[2]){
+score++;
+f.textContent="✓ Correcto";
+f.className="feedback good";
+}else{
+f.textContent="✗ Revisa la explicación e inténtalo otra vez.";
+f.className="feedback bad";
+}
+});
+document.getElementById(id+"_result").textContent=
+"Resultado: "+score+" de "+quizzes[id].length+" respuestas correctas.";
+}
+
+Object.keys(quizzes).forEach(renderQuiz);
+
+const story="Daniel nació en Rumanía. Durante su juventud trabajaba en un taller. En 2023 decidió mudarse a España. Nunca había vivido fuera de su país. Al principio le costaba comunicarse en español, así que empezó un curso. Poco a poco fue superando las dificultades. Desde entonces ha adquirido experiencia y ha ganado mucha confianza.";
+
+document.getElementById("transcript").textContent=story;
+
+function listen(){
+if(!("speechSynthesis" in window)){
+document.getElementById("audioStatus").textContent="Tu navegador no admite la lectura automática. Consulta la transcripción.";
+return;
+}
+speechSynthesis.cancel();
+const speech=new SpeechSynthesisUtterance(story);
+speech.lang="es-ES";
+speech.rate=0.88;
+const voice=speechSynthesis.getVoices().find(v=>v.lang==="es-ES");
+if(voice)speech.voice=voice;
+speechSynthesis.speak(speech);
+}
+
+function stopAudio(){
+if("speechSynthesis" in window)speechSynthesis.cancel();
+}
+
+function store(key,value){
+try{localStorage.setItem("ele_u1i1_"+key,value)}catch(e){}
+}
+function load(key){
+try{return localStorage.getItem("ele_u1i1_"+key)||""}catch(e){return ""}
+}
+
+for(let i=1;i<=6;i++){
+const tile=document.createElement("div");
+tile.className="tile";
+tile.innerHTML="<strong>Acontecimiento "+i+"</strong><input type='text' aria-label='Fecha "+i+"' placeholder='Fecha o etapa' id='date"+i+"'><textarea style='min-height:85px;margin-top:8px' aria-label='Acontecimiento "+i+"' placeholder='¿Qué ocurrió?' id='event"+i+"'></textarea>";
+document.getElementById("timeline").appendChild(tile);
+["date","event"].forEach(prefix=>{
+const el=document.getElementById(prefix+i);
+el.value=load(prefix+i);
+el.addEventListener("input",()=>store(prefix+i,el.value));
+});
+}
+
+function updateProgress(){
+const tasks=[...document.querySelectorAll(".task")];
+const total=tasks.filter(t=>t.checked).length;
+document.getElementById("progress").value=total;
+document.getElementById("progressText").textContent="Tu progreso: "+total+" de 8 bloques";
+tasks.forEach(t=>store(t.id,t.checked?"1":"0"));
+}
+
+document.querySelectorAll(".task").forEach(t=>{
+t.checked=load(t.id)==="1";
+t.addEventListener("change",updateProgress);
+});
+updateProgress();
+
+const writing=document.getElementById("writing");
+writing.value=load("writing");
+writing.addEventListener("input",()=>store("writing",writing.value));
+
+function saveWriting(){
+store("writing",writing.value);
+document.getElementById("saved").textContent="Trabajo conservado en este navegador. Descárgalo para guardar una copia.";
+}
+
+function downloadWork(){
+let content="ESPAÑOL EN CONTEXTO\nUnidad 1 - Itinerario 1\n\nMI LÍNEA DE VIDA\n";
+for(let i=1;i<=6;i++){
+content+=document.getElementById("date"+i).value+": "+document.getElementById("event"+i).value+"\n";
+}
+content+="\nMI AUTOBIOGRAFÍA\n"+writing.value;
+const url=URL.createObjectURL(new Blob([content],{type:"text/plain;charset=utf-8"}));
+const a=document.createElement("a");
+a.href=url;
+a.download="U1_Mi_historia.txt";
+a.click();
+setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+</script>
+</body>
+</html>
+ya
